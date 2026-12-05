@@ -1,5 +1,3 @@
-# Solução
-
 
 ## Sobre o Projeto
 
