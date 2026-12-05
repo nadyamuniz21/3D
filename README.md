@@ -23,8 +23,3 @@
 
 <a href="presentation/README.md"> Apresentação </a>
 
-
-# Código
-
-<a href="src/README.md"> Código Fonte</a>
-
